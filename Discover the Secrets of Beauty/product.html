@@ -1,0 +1,91 @@
+<style>
+.a1{float:left;
+    padding: 50px;
+    margin:20px;
+    background-color: pink;
+    width:500px;
+    height:500px;
+    text-align: center;
+    color:rgb(251, 135, 154);
+    border-radius: 30px;}
+
+.a2{display :flex;}
+
+ 
+    a:hover  { text-decoration: none;font-size:20px; font-weight:bold; color: rgb(240, 97, 121);} 
+    a:active { text-decoration: none; }
+    a:link   { text-decoration: none; }
+    a{color:white;}
+
+ body{background-image: url("AA4.jpg");
+      background-size: cover;}
+
+.photo{width:500px;
+    height:400px;
+    background-size: cover;}
+    .navbar {
+        width: 85%;
+        margin: auto;
+        padding: 0px 0;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+     }
+#logo {
+        width: 120px;
+        cursor: pointer;
+     }    
+
+     
+.navbar ul li {
+        list-style: none;
+        display: inline-block;
+        margin:  20px;
+        position: relative;
+        font-weight: 600;
+     }
+ .navbar ul li a {
+        text-decoration: none;
+        color: rgb(65, 5, 39);
+        font-size: 20px;
+        text-transform: uppercase;
+     }
+ul li a:hover{background-color: rgb(241, 111, 165);}
+     
+     .navbar ul li::after {
+        height: 3px;
+        width: 0;
+        position: absolute;
+        left: 0;
+        bottom: -10px;
+        
+     }
+     
+.navbar ul li:hover::after {
+        width: 100%;
+     
+     }
+
+</style>
+<body>
+    <div class="navbar">
+        <img src="logo1.png" id="logo">
+
+
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="product.html">Product</a></li>
+            <li><a href="review.html">Review</a></li>
+            <li><a href="contact.html">Contact</a></li>
+
+
+        </ul>
+    </div>
+<div class="a2">
+<div class="a1"><h2><a href="product1.html"><img src="p2.jpg" class="photo"> Skincare</a></h2></div>
+<div class="a1"><h2><a href="product2.html"><img src="p1.jpg" class="photo"> Cosmetic</a></h2></div>
+<div class="a1"><h2><a href="product3.html"><img src="p3.jpg" class="photo"> Hair Product</a></h2></div>
+<div class="a1"><h2><a href="product4.html"><img src="p4.jpg" class="photo"> Body Care Product</a></h2></div>
+</div>
+</body>

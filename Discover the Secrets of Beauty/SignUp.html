@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+<head>>
+<style>
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-image: url("loginsignupbg.jpg");
+}
+
+* {
+  box-sizing: border-box;
+}
+
+
+.container {
+  padding: 20px;
+  background-color: rgb(249, 220, 240);
+  width: 28%;
+  margin-left: 36%;
+  margin-top: 1%;
+
+
+}
+.container:hover{
+  box-shadow: 0 8px 20px rgb(175, 15, 124);
+    transform:translate(0px,2px);
+}
+input[type=text],input[type=password] {
+  width: 100%;
+  padding: 15px;
+  margin: 10px 20px 10px 30px;
+  display: inline-block;
+  border: none;
+  background: #f1f1f1;
+}
+
+
+input[type=text]:focus, input[type=password]:focus {
+  background-color: #ddd;
+  outline: none;
+}
+
+
+hr {
+  border: 1px solid #4b4b4b;
+  margin-bottom: 25px;
+}
+
+
+.registerbtn {
+  background-color: #ff0676;
+  color: white;
+  padding: 16px 20px;
+  margin: 8px 0;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  opacity: 0.9;
+}
+
+.registerbtn:hover {
+  opacity: 1;
+}
+
+
+h1{
+    font-size: 45px;
+}
+div h1,p{
+    text-align: center;
+}
+.error{
+  color: rgb(255, 0, 183);
+}
+table tr td span{
+    padding-left: 37%;
+}
+</style>
+</head>
+<body>
+
+<form action="home.html" onsubmit="return checkMethod()">
+  <div class="container">
+    <h1>SignUp</h1>
+    <p>Please fill in this form to sign up.</p>
+    <hr>
+    <table>
+
+    <tr>
+        <td><label for="name" >Name</label></td>
+        <td colspan="2"><input type="text" placeholder="Enter name" name="name" id="name"></td>
+    </tr>
+    <tr>
+      <td colspan="3"><span class="error" id="nameerror"></span></td>
+  </tr>
+
+    <tr>
+   <td> <label for="email" >Email</label></td>
+    <td colspan="2"><input type="text" placeholder="Enter Email" name="email" id="email"><br></td>
+    </tr>
+    <tr>
+      <td colspan="3"><span class="error" id="emailerror"></span></td>
+  </tr>
+
+    <tr>
+    <td><label for="psw" >Password</label></td>
+    <td colspan="2"><input type="password" placeholder="Enter Password" name="psw" id="psw"><br></td>
+    </tr>
+    <tr>
+      <td colspan="3"><span class="error" id="pswerror"></span></td>
+  </tr>
+
+    <tr>
+    <td><label for="psw-repeat" >Re-Password</label></td>
+    <td colspan="2"><input type="password" placeholder="Enter Repeat Password" name="psw-repeat" id="Re-psw"></td>
+    </tr>
+    <tr>
+      <td colspan="3"><span class="error" id="repswerror"></span></td>
+  </tr>
+    </table>
+    <hr>
+  <button type="submit" class="registerbtn">Sign Up</button>
+  </div>
+</form>
+<script>
+  function checkMethod(){
+    var name=document.getElementById("name").value.trim();
+    var email=document.getElementById("email").value.trim();
+    var psw=document.getElementById("psw").value.trim();
+    var repsw=document.getElementById("Re-psw").value.trim();
+
+    document.getElementById("nameerror").innerHTML='';
+    document.getElementById("emailerror").innerHTML='';
+    document.getElementById("pswerror").innerHTML='';
+    document.getElementById("repswerror").innerHTML='';
+
+    var isValid = true;
+     
+if (name === '') {
+    document.getElementById('nameerror').innerHTML = '*please fill in name';
+    isValid = false;
+}
+if (email === '') {
+    document.getElementById('emailerror').innerHTML = '*please fill in email';
+    isValid = false;
+}
+if (psw === '') {
+    document.getElementById('pswerror').innerHTML = '*please fill in password';
+    isValid = false;
+}
+if (repsw === '') {
+    document.getElementById('repswerror').innerHTML = '*please fill in Re-password';
+    isValid = false;
+}
+if (psw !== repsw) {
+    document.getElementById('repswerror').innerHTML = '*please fill same password';
+    isValid = false;
+        }
+
+  if (!isValid) {
+    event.preventDefault(); 
+      }
+  }
+</script>
+</body>
+</html>
